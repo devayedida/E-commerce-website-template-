@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Shopping Bag | FRAMEON</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header id="header">
+    <a href="index.html" class="logo">FRAME<span>ON</span></a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html" class="active">Cart</a>
+    </nav>
+
+    <a href="cart.html" class="header-cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span id="cart-count">0</span>
+    </a>
+</header>
+
+<!-- CART HERO -->
+<section class="cart-hero">
+    <div>
+        <p>YOUR STYLE. YOUR CHOICE.</p>
+        <h1>Your Shopping <span>Bag.</span></h1>
+        <p class="cart-hero-subtitle">
+            Discover your selections and make them yours.
+        </p>
+    </div>
+    <div class="cart-hero-icon">
+        <i class="fa-solid fa-bag-shopping"></i>
+    </div>
+</section>
+
+<!-- CART MAIN -->
+<main class="cart-main">
+
+    <div class="cart-topline">
+        <div>
+            <h2>Shopping Bag</h2>
+            <p>Review your selected products before checkout.</p>
+        </div>
+
+        <a href="shop.html" class="continue-shopping">
+            <i class="fa-solid fa-arrow-left"></i>
+            Continue Shopping
+        </a>
+    </div>
+
+    <div class="cart-layout">
+
+        <!-- PRODUCTS -->
+        <section class="cart-products-panel">
+
+            <div class="cart-panel-heading">
+                <h3>Your Products</h3>
+                <button id="clear-cart" class="clear-cart">
+                    <i class="fa-regular fa-trash-can"></i>
+                    Clear Bag
+                </button>
+            </div>
+
+            <!-- EMPTY CART -->
+            <div id="empty-cart" class="empty-cart">
+                <div class="empty-cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </div>
+                <h2>Your bag is waiting</h2>
+                <p>You haven't added anything to your bag yet.</p>
+                <a href="shop.html" class="empty-shop-btn">
+                    Explore Collection
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- JAVASCRIPT ADDS PRODUCTS HERE -->
+            <div id="cart-items" class="cart-items"></div>
+
+        </section>
+
+        <!-- ORDER SUMMARY -->
+        <aside class="cart-summary">
+
+            <h3>Order Summary</h3>
+            <p class="summary-caption">Your order at a glance.</p>
+
+            <div class="summary-line">
+                <span>Subtotal</span>
+                <strong id="cart-subtotal">$0.00</strong>
+            </div>
+
+            <div class="summary-line">
+                <span>Shipping</span>
+                <strong>Calculated at checkout</strong>
+            </div>
+
+            <div class="summary-line">
+                <span>Discount</span>
+                <strong>$0.00</strong>
+            </div>
+
+            <div class="summary-divider"></div>
+
+            <div class="summary-total">
+                <span>Total</span>
+                <strong id="cart-total">$0.00</strong>
+            </div>
+
+            <button type="button" class="checkout-btn" disabled>
+                Proceed to Checkout
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div class="secure-checkout">
+                <i class="fa-solid fa-shield-halved"></i>
+                Secure shopping experience
+            </div>
+
+            <div class="cart-benefits">
+                <div>
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <span>Reliable Delivery</span>
+                </div>
+                <div>
+                    <i class="fa-solid fa-rotate-left"></i>
+                    <span>Easy Returns</span>
+                </div>
+                <div>
+                    <i class="fa-solid fa-lock"></i>
+                    <span>Safe Shopping</span>
+                </div>
+            </div>
+
+        </aside>
+
+    </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="cart-footer">
+    <a href="index.html" class="logo">FRAME<span>ON</span></a>
+    <p>Designed for your everyday style.</p>
+    <p>© 2026 FRAMEON. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
